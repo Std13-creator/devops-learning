@@ -221,3 +221,48 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ----------------------------------------------------------- my ----------------------------------
+# Секреты, переменные окружения и ключи (САМОЕ ВАЖНОЕ)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.pub
+id_rsa*
+secrets.*
+credentials*
+
+# Terraform (состояния и провайдеры)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Ansible
+*.retry
+vault_pass.txt
+
+# Kubernetes и Helm
+kubeconfig
+*.kubeconfig
+
+# Виртуальные машины (Vagrant / Packer)
+.vagrant/
+packer_cache/
+
+# Python (если пишете скрипты автоматизации)
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Редакторы, ОС и логи
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
