@@ -54,9 +54,10 @@ sudo nano /etc/ssh/sshd_config
 
 В нем меняем строки на:
 `PasswordAuthentication no`
+
 Запрещаем вход под root:
-Потом как обычно 
 `PermitRootLogin no`
+Потом как обычно 
 Ctrl+o, Enter, Ctrl+x
 
 Чтобы применилист изменения, необходимо перезапустить службу sshd, для этого:
