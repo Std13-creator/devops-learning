@@ -266,3 +266,5 @@ venv/
 .DS_Store
 Thumbs.db
 *.log
+
+devops-learning.pdf
