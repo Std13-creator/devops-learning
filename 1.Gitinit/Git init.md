@@ -12,7 +12,7 @@ git --version
 
 ```
 git config --global user.name "Std13-creator"
-git config --global user.email "std1331@gmail.com"
+git config --global user.email "s***@gmail.com"
 ```
 
 4) Переходим в папку нашего проекта и клонируем репозиторий:
